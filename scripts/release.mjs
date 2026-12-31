@@ -23,7 +23,7 @@ function exec(command, silent = false) {
       encoding: 'utf-8'
     });
   } catch (error) {
-    throw new Error(`Command failed: ${command}\n${error.message}`);
+    throw new Error(`Command failed: ${command}\n${error.message}`, { cause: error });
   }
 }
 
